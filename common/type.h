@@ -23,8 +23,13 @@ typedef struct {
     uint64_t mapSize;
     uint64_t descriptorSize;
 } BootInfo;
-extern BootInfo* gInfo;
 
 #define NULL ((void*)0)
+#define WHITE 0x00FFFFFF
+#define BLACK 0x00000000
+#define GRAY  0x00333333
+#define RED   0x00FF0000
+#define GREEN 0x0000FF00
+#define BLUE  0x000000FF
 
 #endif //TYPES_H

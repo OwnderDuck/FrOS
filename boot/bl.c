@@ -9,7 +9,7 @@ EFI_STATUS efiMain(EFI_HANDLE ImageHandle,EFI_SYSTEM_TABLE *SystemTable) {
     if (EFI_ERROR(status)) {return status;}
     SystemTable->ConOut->OutputString(
         SystemTable->ConOut,
-        L"Hello UEFI. I'm bootloader.\n"
+        L"Hello UEFI. I'm bootloader.\r\n"
     );
 
     BootInfo info;
